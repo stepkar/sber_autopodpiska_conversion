@@ -1,0 +1,41 @@
+{
+  "model_kind": "hgb",
+  "encoder": "ColumnTransformer",
+  "threshold": 0.33825581284235146,
+  "features": [
+    "utm_source",
+    "utm_medium",
+    "utm_campaign",
+    "utm_adcontent",
+    "utm_keyword",
+    "device_category",
+    "device_os",
+    "device_brand",
+    "device_browser",
+    "geo_country",
+    "geo_city",
+    "traffic_kind",
+    "is_mobile",
+    "is_russia",
+    "visit_number",
+    "visit_hour",
+    "visit_dayofweek",
+    "is_weekend",
+    "visit_month",
+    "screen_width",
+    "screen_height",
+    "screen_area"
+  ],
+  "metrics_test": {
+    "roc_auc": 0.7008928571428572,
+    "pr_auc": 0.47658834067547085,
+    "f1": 0.6031746031746031,
+    "precision": 0.48717948717948717,
+    "recall": 0.7916666666666666,
+    "threshold": 0.33825581284235146,
+    "positive_rate": 0.3
+  },
+  "n_train": 320,
+  "n_test": 80,
+  "model_params": null
+}
